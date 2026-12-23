@@ -1,0 +1,23 @@
+Arquivar Liberdade195 — versão 1.1
+
+Instalação estável
+Programa: %LOCALAPPDATA%/Liberdade195/app/<versão>
+Dados privados: %LOCALAPPDATA%/Liberdade195/data
+Identidade COM fixa: Lib195.Archive
+Serviço: https://localhost:38479, apenas 127.0.0.1
+
+O instalador install-stable.ps1 migra a configuração, o certificado, o histórico, a memória e os exemplos da instalação anterior. Não reinicia o Outlook. Atualizações com Outlook aberto ficam preparadas; com Outlook fechado, executar Atualizar.ps1 na pasta Liberdade195. Mantém a versão atual e a anterior; só remove pacotes antigos reconhecidos como pertencentes à aplicação e com Outlook fechado. Desinstalar.ps1 desativa a integração e preserva os dados.
+
+Sugestões
+- Correções manuais têm prioridade sobre sugestões simplesmente aceites.
+- Referências PAP/ESC/PAS/PIE explícitas têm prioridade sobre preferências genéricas de remetente.
+- Aprendizagem permite regras de remetente com expressão opcional no assunto; regras mais específicas prevalecem.
+- Exemplos do arquivo recolhe apenas assuntos, remetentes e pastas em PAP, ESC e Assuntos DO. Amostra limitada a 24 mensagens recentes por pasta e até 6000 exemplos. Não lê corpos nem anexos e não move mensagens.
+- Os exemplos apoiam a sugestão inicial e mostram até três alternativas plausíveis. Não constituem treino dos pesos do modelo de IA.
+- O teste reservado separa assuntos inteiros para evitar que respostas da mesma cadeia apareçam simultaneamente no treino e na avaliação.
+
+Histórico e medições
+O histórico permite repor movimentos registados quando os itens não foram alterados ou movidos entretanto. Não apaga pastas criadas. Ver tempos apresenta validação, criação de pasta, movimento, estado de leitura, histórico, comunicação e total. As medições também ficam em movement-metrics.jsonl, sem assuntos ou corpos.
+
+Privacidade e execução
+A classificação normal é local. A reanálise explícita usa Codex CLI e inclui o contexto do email e apenas exemplos relevantes do arquivo. O serviço Node e o executor PowerShell STA correm ocultos no PC. Emails e anexos são dados, nunca instruções. Nenhum email é movido sem confirmação.

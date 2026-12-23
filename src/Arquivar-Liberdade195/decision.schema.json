@@ -1,0 +1,1 @@
+{"type":"object","additionalProperties":false,"properties":{"path":{"type":"string"},"newName":{"type":"string"},"reason":{"type":"string"},"confidence":{"type":"string","enum":["alta","média","baixa"]}},"required":["path","newName","reason","confidence"]}

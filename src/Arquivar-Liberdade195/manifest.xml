@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0" xsi:type="MailApp">
+ <Id>c0cbd284-bf7c-44db-84a5-1f950a4ef2e8</Id><Version>1.1.0.0</Version><ProviderName>Liberdade195 — arquivo pessoal</ProviderName><DefaultLocale>pt-PT</DefaultLocale>
+ <DisplayName DefaultValue="Arquivar Liberdade195"/><Description DefaultValue="Sugere uma subpasta da obra e pede confirmação antes de criar pastas ou mover o email. Requer o serviço local neste computador."/>
+ <IconUrl DefaultValue="https://localhost:38479/icon-32.png"/><HighResolutionIconUrl DefaultValue="https://localhost:38479/icon-64.png"/><SupportUrl DefaultValue="https://localhost:38479/taskpane.html"/>
+ <AppDomains><AppDomain>https://localhost:38479</AppDomain></AppDomains><Hosts><Host Name="Mailbox"/></Hosts><Requirements><Sets><Set Name="Mailbox" MinVersion="1.5"/></Sets></Requirements>
+ <FormSettings><Form xsi:type="ItemRead"><DesktopSettings><SourceLocation DefaultValue="https://localhost:38479/taskpane.html"/><RequestedHeight>350</RequestedHeight></DesktopSettings></Form></FormSettings>
+ <Permissions>ReadWriteMailbox</Permissions><Rule xsi:type="ItemIs" ItemType="Message" FormType="Read"/><DisableEntityHighlighting>false</DisableEntityHighlighting>
+ <VersionOverrides xmlns="http://schemas.microsoft.com/office/mailappversionoverrides" xsi:type="VersionOverridesV1_0">
+  <Requirements><bt:Sets DefaultMinVersion="1.5"><bt:Set Name="Mailbox"/></bt:Sets></Requirements><Hosts><Host xsi:type="MailHost"><DesktopFormFactor>
+   <ExtensionPoint xsi:type="MessageReadCommandSurface"><OfficeTab id="TabDefault"><Group id="Lib195.ArchiveGroup"><Label resid="Group.Label"/>
+    <Control xsi:type="Button" id="Lib195.Archive"><Label resid="Button.Label"/><Supertip><Title resid="Button.Label"/><Description resid="Button.Description"/></Supertip><Icon><bt:Image size="16" resid="Icon16"/><bt:Image size="32" resid="Icon32"/><bt:Image size="80" resid="Icon80"/></Icon><Action xsi:type="ShowTaskpane"><SourceLocation resid="Pane.Url"/></Action></Control>
+   </Group></OfficeTab></ExtensionPoint>
+  </DesktopFormFactor></Host></Hosts>
+  <Resources><bt:Images><bt:Image id="Icon16" DefaultValue="https://localhost:38479/icon-16.png"/><bt:Image id="Icon32" DefaultValue="https://localhost:38479/icon-32.png"/><bt:Image id="Icon80" DefaultValue="https://localhost:38479/icon-80.png"/></bt:Images><bt:Urls><bt:Url id="Pane.Url" DefaultValue="https://localhost:38479/taskpane.html"/></bt:Urls><bt:ShortStrings><bt:String id="Group.Label" DefaultValue="Liberdade195"/><bt:String id="Button.Label" DefaultValue="Arquivar Liberdade195"/></bt:ShortStrings><bt:LongStrings><bt:String id="Button.Description" DefaultValue="Analisar este email, sugerir uma pasta da obra e confirmar o arquivo."/></bt:LongStrings></Resources>
+ <VersionOverrides xmlns="http://schemas.microsoft.com/office/mailappversionoverrides/1.1" xsi:type="VersionOverridesV1_1">
+  <Requirements><bt:Sets DefaultMinVersion="1.14"><bt:Set Name="Mailbox"/></bt:Sets></Requirements><Hosts><Host xsi:type="MailHost"><DesktopFormFactor>
+   <ExtensionPoint xsi:type="MessageReadCommandSurface"><OfficeTab id="TabDefault"><Group id="Lib195.ArchiveGroup"><Label resid="Group.Label"/>
+    <Control xsi:type="Button" id="Lib195.Archive"><Label resid="Button.Label"/><Supertip><Title resid="Button.Label"/><Description resid="Button.Description"/></Supertip><Icon><bt:Image size="16" resid="Icon16"/><bt:Image size="32" resid="Icon32"/><bt:Image size="80" resid="Icon80"/></Icon><Action xsi:type="ShowTaskpane"><SourceLocation resid="Pane.Url"/><SupportsPinning>true</SupportsPinning><SupportsNoItemContext>true</SupportsNoItemContext><SupportsMultiSelect>true</SupportsMultiSelect></Action></Control>
+   </Group></OfficeTab></ExtensionPoint>
+  </DesktopFormFactor></Host></Hosts>
+  <Resources><bt:Images><bt:Image id="Icon16" DefaultValue="https://localhost:38479/icon-16.png"/><bt:Image id="Icon32" DefaultValue="https://localhost:38479/icon-32.png"/><bt:Image id="Icon80" DefaultValue="https://localhost:38479/icon-80.png"/></bt:Images><bt:Urls><bt:Url id="Pane.Url" DefaultValue="https://localhost:38479/taskpane.html"/></bt:Urls><bt:ShortStrings><bt:String id="Group.Label" DefaultValue="Liberdade195"/><bt:String id="Button.Label" DefaultValue="Arquivar Liberdade195"/></bt:ShortStrings><bt:LongStrings><bt:String id="Button.Description" DefaultValue="Analisar este email, sugerir uma pasta da obra e confirmar o arquivo."/></bt:LongStrings></Resources>
+ </VersionOverrides></VersionOverrides>
+</OfficeApp>

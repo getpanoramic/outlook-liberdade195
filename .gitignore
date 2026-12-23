@@ -1,0 +1,18 @@
+# User data and credentials
+data/
+*.pfx
+*.cer
+*.dpapi
+auth.json
+config.local.json
+suggestions-memory.json
+archive-examples.json
+*.journal.jsonl
+*.msg
+
+# Local build output
+bin/
+obj/
+*.dll
+*.pdb
+node_modules/
